@@ -37,4 +37,9 @@ public class SeleniumTest {
 	public void elementsUi3() {
 		System.out.println("elementsUi");
 	}   
+
+	@Test
+	public void elementsUi4() {
+		System.out.println("elementsUi");
+	}	
 }
