@@ -17,6 +17,11 @@ public class RESTAPITest {
 		System.out.println("postJira5");
 		System.out.println("postJira6");
 		System.out.println("postJira7");
+
+		System.out.println("postJira44");
+		System.out.println("postJira55");
+		System.out.println("postJira66");
+		System.out.println("postJira77");		
 	}
 	
 	@Test

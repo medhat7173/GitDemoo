@@ -12,6 +12,8 @@ public class SeleniumTest {
 		System.out.println("BrowserAUtomation");	
 		
 		System.out.println("Web Automation");  
+
+		System.out.println("Web Automation 2");
 	}
 	@Test
 	public void elementsUi()
