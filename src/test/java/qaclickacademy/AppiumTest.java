@@ -9,6 +9,8 @@ public class AppiumTest {
 		System.out.println("NativeAPpAndroid");
 		
 		System.out.println("NativeAPpAndroid");
+
+		System.out.println("NativeAPpAndroid 2");		
 	}
 	
     @Test
@@ -17,6 +19,8 @@ public class AppiumTest {
         System.out.println("NativeAPpAndroid");
         
         System.out.println("NativeAPpAndroid");
+
+		System.out.println("NativeAPpAndroid 2");		
     }	
 	
 	@Test
@@ -26,6 +30,8 @@ public class AppiumTest {
 		
 		System.out.println("IOSApps");
 		System.out.println("IOSApps");
-		
+
+		System.out.println("IOSApps 2");
+		System.out.println("IOSApps 2");		
 	}
 }

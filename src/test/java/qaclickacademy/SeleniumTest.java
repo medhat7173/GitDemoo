@@ -32,4 +32,9 @@ public class SeleniumTest {
    {
      System.out.println("elementsUi");   
    }   
+
+	@Test
+	public void elementsUi3() {
+		System.out.println("elementsUi");
+	}   
 }

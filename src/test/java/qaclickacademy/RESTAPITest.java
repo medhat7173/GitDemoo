@@ -35,4 +35,9 @@ public class RESTAPITest {
     {
         System.out.println("deleteTwddtter");    
     }	
+
+	@Test
+	public void deleteTwitte22() {
+		System.out.println("deleteTwddtter");
+	}	
 }
